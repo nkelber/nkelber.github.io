@@ -1,7 +1,9 @@
 ## Current Role
-**Senior Educator**, [Ithaka S+R](https://sr.ithaka.org/blog/?fwp_authors=322490)
+**Independent consultant for AI training and enablement**, Reach me at nkelber at gmail
 
 ## Past Roles
+**Senior Educator**, [Ithaka S+R](https://sr.ithaka.org/blog/?fwp_authors=322490)
+
 **Education Manager**, Ithaka Labs
 
 **Director**, Text Analysis Pedagogy (TAP) Institute
@@ -10,20 +12,20 @@
 
 **Digital Scholarship Specialist**, University Libraries at UNC Chapel Hill
 
-**Manager of Digital Projects**, Detroit Historical Society
-
-## Current Projects
+## Past Projects
 **Integrating AI Literacy into the Curricula**<br />
-A research project and community of practice for 57 North American colleges and universities
+A community of practice for AI literacy and enablement at 57 North American colleges and universities
 
 **Teaching & Learning: AI Immersion Program** <br />
 A community of practice for teaching and learning center staff in the California State University system
 
-## Past Projects
+**[Incorporating Environmental Perspectives into AI Literacy](https://sr.ithaka.org/blog/understanding-the-environmental-impacts-of-artificial-intelligence/)** <br />
+Developing an educational framework, libguide, and open course materials
+
 **[Constellate](https://github.com/ithaka/constellate-notebooks)** <br />
 A software platform that helped teachers and students with text analysis and artificial intelligence.
 
-**TAP Institute**<br />
+**[TAP Institute](https://labs.ithaka.org/project/text-analysis-pedagogy-institute-2/)**<br />
 An international institute on text analysis that brought together thousands of teachers and scholars from around the world.
 
 **[On the Books: Jim Crow and Algorithms of Resistance](https://onthebooks.lib.unc.edu/)**<br />
@@ -36,10 +38,9 @@ A community history project to commemorate the 50th anniversary of the 1967 civi
 
 * Project Management
 * Organizational Change Management
+* Technical and Professional Training for AI and NLP
 * Community Building
 * Grant, Policy, and Technical Writing
-* Technical and Professional Training for AI and NLP
-
 
 ## More Information
 
