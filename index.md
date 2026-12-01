@@ -2,11 +2,11 @@
 **AI training and enablement consultant**, Reach me at nkelber at gmail
 
 ## Past Roles
-**Senior Educator**, Ithaka S+R
-**Education Manager**, Ithaka Labs
-**Director**, Text Analysis Pedagogy (TAP) Institute
-**Faculty**, Mike Ilitch School of Business, Wayne State University
-**Digital Scholarship Specialist**, University Libraries at UNC Chapel Hill
+**Senior Educator**, Ithaka S+R <br />
+**Education Manager**, Ithaka Labs<br />
+**Director**, Text Analysis Pedagogy (TAP) Institute<br />
+**Faculty**, Mike Ilitch School of Business, Wayne State University<br />
+**Digital Scholarship Specialist**, University Libraries at UNC Chapel Hill<br />
 
 ## Past Projects
 **Integrating AI Literacy into the Curricula**<br />
