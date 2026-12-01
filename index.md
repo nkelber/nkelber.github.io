@@ -1,15 +1,11 @@
 ## Current Role
-**Independent consultant for AI training and enablement**, Reach me at nkelber at gmail
+**AI training and enablement consultant**, Reach me at nkelber at gmail
 
 ## Past Roles
-**Senior Educator**, [Ithaka S+R](https://sr.ithaka.org/blog/?fwp_authors=322490)
-
+**Senior Educator**, Ithaka S+R
 **Education Manager**, Ithaka Labs
-
 **Director**, Text Analysis Pedagogy (TAP) Institute
-
 **Faculty**, Mike Ilitch School of Business, Wayne State University
-
 **Digital Scholarship Specialist**, University Libraries at UNC Chapel Hill
 
 ## Past Projects
